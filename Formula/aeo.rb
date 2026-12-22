@@ -1,26 +1,26 @@
 class Aeo < Formula
   desc "GEO CLI for AI search engine visibility"
   homepage "https://github.com/aeolo-ai/aeo"
-  version "2.4.1"
+  version "3.0.1"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/aeolo-ai/aeo/releases/download/v2.4.1/aeo_darwin_arm64.tar.gz"
-      sha256 "78c826ee8bb403e89a93d081ef7f6b08f147850b10b81e469b660bb2c1287da4"
+      url "https://github.com/aeolo-ai/aeo/releases/download/v3.0.1/aeo_darwin_arm64.tar.gz"
+      sha256 "344b584168d66d162fc0370edc1ce79b5df2e47c1abb1987efebd03c3c62449a"
     else
-      url "https://github.com/aeolo-ai/aeo/releases/download/v2.4.1/aeo_darwin_amd64.tar.gz"
-      sha256 "528b7c8502176fd8b6fdf640d37bb5e1811bcb382350139184cc7f22dd9f1b0b"
+      url "https://github.com/aeolo-ai/aeo/releases/download/v3.0.1/aeo_darwin_amd64.tar.gz"
+      sha256 "9a398b0abdc87d517b7b38fd48e9d2ad677d0e1d972a4a996a00a45de0d904f0"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/aeolo-ai/aeo/releases/download/v2.4.1/aeo_linux_arm64.tar.gz"
-      sha256 "c7ab2d188ab86b60a5427d2fb8ecb49ab6806f2d54d211836a488b957c96a984"
+      url "https://github.com/aeolo-ai/aeo/releases/download/v3.0.1/aeo_linux_arm64.tar.gz"
+      sha256 "851d497d59b51ca0ee2259f8a73a6017800789d484f50085ede2e4a95e18604b"
     else
-      url "https://github.com/aeolo-ai/aeo/releases/download/v2.4.1/aeo_linux_amd64.tar.gz"
-      sha256 "5d41fad470308cb0fa8b486de2dbe36c2d9f4dea141588295baf709abd688d3f"
+      url "https://github.com/aeolo-ai/aeo/releases/download/v3.0.1/aeo_linux_amd64.tar.gz"
+      sha256 "87b283eff92b02a7e7e1e26dfe4731e48d31821874fb4f91c02b70875938f360"
     end
   end
 
